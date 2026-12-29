@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/gopalshrmaa/Leetcode/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/gopalshrmaa/Leetcode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/gopalshrmaa/Leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gopalshrmaa/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gopalshrmaa/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 | [3834-merge-adjacent-equal-elements](https://github.com/gopalshrmaa/Leetcode/tree/master/3834-merge-adjacent-equal-elements) |
 ## Stack
@@ -77,6 +78,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0907-sum-of-subarray-minimums](https://github.com/gopalshrmaa/Leetcode/tree/master/0907-sum-of-subarray-minimums) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gopalshrmaa/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 | [3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element](https://github.com/gopalshrmaa/Leetcode/tree/master/3738-longest-non-decreasing-subarray-after-replacing-at-most-one-element) |
 ## Greedy
 |  |
@@ -102,4 +104,17 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0389-find-the-difference](https://github.com/gopalshrmaa/Leetcode/tree/master/0389-find-the-difference) |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gopalshrmaa/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Graph Theory
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gopalshrmaa/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Topological Sort
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gopalshrmaa/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Bitmask
+|  |
+| ------- |
+| [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/gopalshrmaa/Leetcode/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 <!---LeetCode Topics End-->
